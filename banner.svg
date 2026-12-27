@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" role="img" aria-label="Muhammad Shakib — mobile app security and reverse engineering, Android and iOS">
+  <defs>
+    <linearGradient id="p2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0b1a2b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="168" rx="12" fill="url(#p2)" stroke="#30363d"/>
+  <g opacity=".55" fill="#2f81f7">
+    <rect x="40" y="110" width="10" height="24"/>
+    <rect x="56" y="96" width="10" height="38"/>
+    <rect x="72" y="80" width="10" height="54"/>
+    <rect x="88" y="64" width="10" height="70"/>
+    <rect x="104" y="48" width="10" height="86"/>
+  </g>
+  <text x="446" y="74" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="34" fill="#e6edf3" letter-spacing="1">MUHAMMAD SHAKIB</text>
+  <text x="446" y="104" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13.5" fill="#79c0ff">MOBILE APP SECURITY · REVERSE ENGINEERING · ANDROID &amp; iOS</text>
+  <rect x="306" y="122" width="280" height="3" rx="2" fill="#2f81f7"/>
+</svg>
