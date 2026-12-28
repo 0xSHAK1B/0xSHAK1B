@@ -49,7 +49,7 @@ Reverse engineer &amp; mobile/backend developer — I turn hardened apps into cl
 
 <div align="center">
 
-[![Message me on Telegram](https://img.shields.io/badge/Message%20me-Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
+[![Website](https://img.shields.io/badge/Website-0xshak1b.github.io-2f81f7?style=for-the-badge&logo=githubpages&logoColor=white)](https://0xshak1b.github.io) &nbsp; [![Message me on Telegram](https://img.shields.io/badge/Message%20me-Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 *Usually reply within a few hours.*
 
