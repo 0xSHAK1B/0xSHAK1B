@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="banner.svg" alt="Muhammad Shakib — mobile app security and reverse engineering, Android and iOS" width="100%">
+<img src="og.png" alt="Muhammad Shakib — mobile app security and reverse engineering, Android and iOS" width="100%">
 
 # Mobile Reverse Engineer &amp; App-Security Specialist — Android &amp; iOS
 
-![Followers](https://img.shields.io/badge/Followers-160%2B-2f81f7?style=flat-square)
-![Top repo](https://img.shields.io/badge/Top%20repo-140%E2%98%85-2ea043?style=flat-square)
-![Open source tools](https://img.shields.io/badge/Open--source%20tools-20%2B-24292f?style=flat-square)
-![Apps instrumented](https://img.shields.io/badge/Apps%20instrumented-15%2B-26a5e4?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Available%20for%20work-2ea043?style=flat-square)
+![Followers](https://img.shields.io/badge/Followers-160%2B-d81e36?style=flat-square&labelColor=0b0a0a)
+![Top repo](https://img.shields.io/badge/Top%20repo-140%E2%98%85-d81e36?style=flat-square&labelColor=0b0a0a)
+![Open source tools](https://img.shields.io/badge/Open--source%20tools-20%2B-d81e36?style=flat-square&labelColor=0b0a0a)
+![Apps instrumented](https://img.shields.io/badge/Apps%20instrumented-15%2B-d81e36?style=flat-square&labelColor=0b0a0a)
+![Status](https://img.shields.io/badge/Status-Available%20for%20work-d81e36?style=flat-square&labelColor=0b0a0a)
 
 Reverse engineer &amp; mobile/backend developer — I turn hardened apps into clean, working software.
 
@@ -49,7 +49,7 @@ Reverse engineer &amp; mobile/backend developer — I turn hardened apps into cl
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-0xshak1b.github.io-2f81f7?style=for-the-badge&logo=githubpages&logoColor=white)](https://0xshak1b.github.io) &nbsp; [![Message me on Telegram](https://img.shields.io/badge/Message%20me-Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
+[![Website](https://img.shields.io/badge/Website-0xshak1b.github.io-d81e36?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b0a0a)](https://0xshak1b.github.io) &nbsp; [![Message me on Telegram](https://img.shields.io/badge/Message%20me-Telegram-d81e36?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0b0a0a)](https://t.me/MUH4MM4DSH4KIB)
 
 *Usually reply within a few hours.*
 
